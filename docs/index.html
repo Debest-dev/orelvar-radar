@@ -15,7 +15,7 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.2;ma
 .intro{padding:34px 20px 24px}h1{font-size:38px}.intro p{margin:6px 0 0;color:var(--mute)}
 .filters{background:var(--soft);border-block:1px solid var(--line)}.filters .wrap{display:flex;flex-wrap:wrap;gap:10px;padding-block:14px}
 input,select{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--navy)}input{flex:1;min-width:200px}
-main{padding-block:28px 60px;min-height:50vh}
+main.wrap{padding-block:32px 60px;min-height:50vh}
 h2{font-size:28px;padding-bottom:12px;border-bottom:2px solid var(--navy);margin-bottom:8px}
 .lead{padding:20px 0 26px;border-bottom:1px solid var(--line)}.lead h3{font-size:32px;max-width:26ch}
 .briefs{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;margin-bottom:44px}
@@ -32,7 +32,7 @@ footer{background:var(--navy);color:#c6ccda;border-top:2px solid var(--gold);fon
 nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding-bottom:env(safe-area-inset-bottom)}nav button{padding:14px 6px}
 .hide{display:none}footer{padding-bottom:90px}}
 </style></head><body>
-<header><div class="wrap"><img src="icons/logo.png" alt="Orelvar"><nav id="nav"></nav></div></header>
+<header><div class="wrap"><img src="icons/logo.png?v=2" alt="Orelvar"><nav id="nav"></nav></div></header>
 <div class="wrap intro"><h1>Technology Law Radar</h1><p id="status">Loading the latest edition.</p></div>
 <div class="filters"><div class="wrap"><input id="q" type="search" placeholder="Filter stories by keyword or source" aria-label="Keyword"><select id="j" aria-label="Jurisdiction"></select><select id="a" aria-label="Area"></select></div></div>
 <main class="wrap" id="main"></main>
