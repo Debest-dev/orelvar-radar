@@ -1,0 +1,22 @@
+{"use_google_news": false,
+"feeds": [
+["TechCabal","https://techcabal.com/feed/","Nigeria","media"],
+["Techpoint Africa","https://techpoint.africa/feed/","Nigeria","media"],
+["Technology Times","https://technologytimes.ng/feed/","Nigeria","media"],
+["TechCity","https://techcityng.com/feed/","Nigeria","media"],
+["MyBroadband","https://mybroadband.co.za/news/feed","South Africa","media"],
+["TechCentral","https://techcentral.co.za/feed/","South Africa","media"],
+["MediaNama","https://www.medianama.com/feed/","India","media"],
+["Inc42","https://inc42.com/feed/","India","media"],
+["EDPB","https://edpb.europa.eu/feed/news_en","European Union","official"],
+["FTC","https://www.ftc.gov/feeds/press-release.xml","United States","official"],
+["EFF","https://www.eff.org/rss/updates.xml","United States","media"],
+["Tech Policy Press","https://www.techpolicy.press/rss/feed.xml","Global","media"],
+["TechCrunch","https://techcrunch.com/feed/","Global","media"],
+["Ars Technica","https://feeds.arstechnica.com/arstechnica/index","Global","media"],
+["The Verge","https://www.theverge.com/rss/index.xml","Global","media"],
+["Wired","https://www.wired.com/feed/rss","Global","media"]
+],
+"google_news": [
+["Google News Nigeria","https://news.google.com/rss/search?q=Nigeria+(data+protection+OR+cybercrime+OR+fintech+regulation+OR+AI+law)+when:2d&hl=en-NG&gl=NG&ceid=NG:en","Nigeria","media"]
+]}
